@@ -1,0 +1,22 @@
+{
+  "language": "en-IN",
+  "nativeName": "English",
+  "status": "manifest-ready-awaiting-recordings",
+  "fallback": "Web Speech API localService en-IN",
+  "clips": {
+    "greeting": "en-IN/greeting.ogg",
+    "source_demo": "en-IN/source_demo.ogg",
+    "source_usb": "en-IN/source_usb.ogg",
+    "status_ok": "en-IN/status_ok.ogg",
+    "status_low_do": "en-IN/status_low_do.ogg",
+    "status_probe_lost": "en-IN/status_probe_lost.ogg",
+    "status_motor_trip": "en-IN/status_motor_trip.ogg",
+    "status_predictive": "en-IN/status_predictive.ogg",
+    "status_stale": "en-IN/status_stale.ogg",
+    "decimal": "en-IN/point.ogg",
+    "unit_mgL": "en-IN/mg_per_litre.ogg",
+    "unit_degC": "en-IN/deg_celsius.ogg",
+    "unit_amp": "en-IN/amperes.ogg",
+    "unit_kWh": "en-IN/kwh.ogg"
+  }
+}

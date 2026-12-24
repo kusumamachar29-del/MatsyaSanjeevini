@@ -1,0 +1,19 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.secrets.json
+
+# Runtime artifacts & caches
+backend/matsya.db*
+backend/tts_cache/
+backend/samples/
+backend/.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Frontend build & dependencies
+app/node_modules/
+app/dist/

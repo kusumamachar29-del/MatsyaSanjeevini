@@ -1,0 +1,172 @@
+[
+  {
+    "version": 1,
+    "source": "demo",
+    "pondId": "pond-01",
+    "deviceId": "sim-01",
+    "bootId": "case-1",
+    "seq": 1,
+    "measuredAt": "2026-12-15T04:30:00Z",
+    "doMgL": 6.2,
+    "doQuality": "valid",
+    "tempC": 27.4,
+    "forecast30MgL": 5.8,
+    "modelId": "demo-regression",
+    "primary": {
+      "request": false,
+      "feedback": "off"
+    },
+    "backup": {
+      "request": false,
+      "feedback": "off"
+    },
+    "currentA": 0,
+    "load": null,
+    "ph": {
+      "value": 7.4,
+      "measuredAt": "2026-12-15T03:00:00Z"
+    },
+    "tdsMgL": {
+      "value": 320,
+      "measuredAt": "2026-12-15T03:00:00Z"
+    },
+    "energyKWh": 1.2,
+    "energySource": "estimated"
+  },
+  {
+    "version": 1,
+    "source": "demo",
+    "pondId": "pond-01",
+    "deviceId": "sim-01",
+    "bootId": "case-2",
+    "seq": 1,
+    "measuredAt": "2026-12-15T04:30:00Z",
+    "doMgL": 4.7,
+    "doQuality": "valid",
+    "tempC": 27.4,
+    "forecast30MgL": 4.3,
+    "modelId": "demo-regression",
+    "primary": {
+      "request": true,
+      "feedback": "running"
+    },
+    "backup": {
+      "request": false,
+      "feedback": "off"
+    },
+    "currentA": 2.3,
+    "load": "normal",
+    "ph": {
+      "value": 7.4,
+      "measuredAt": "2026-12-15T03:00:00Z"
+    },
+    "tdsMgL": {
+      "value": 320,
+      "measuredAt": "2026-12-15T03:00:00Z"
+    },
+    "energyKWh": 1.2,
+    "energySource": "estimated"
+  },
+  {
+    "version": 1,
+    "source": "demo",
+    "pondId": "pond-01",
+    "deviceId": "sim-01",
+    "bootId": "case-3",
+    "seq": 1,
+    "measuredAt": "2026-12-15T04:30:00Z",
+    "doMgL": null,
+    "doQuality": "fault",
+    "tempC": 27.4,
+    "forecast30MgL": null,
+    "modelId": null,
+    "primary": {
+      "request": false,
+      "feedback": "off"
+    },
+    "backup": {
+      "request": false,
+      "feedback": "off"
+    },
+    "currentA": 0,
+    "load": null,
+    "ph": {
+      "value": 7.4,
+      "measuredAt": "2026-12-15T03:00:00Z"
+    },
+    "tdsMgL": {
+      "value": 320,
+      "measuredAt": "2026-12-15T03:00:00Z"
+    },
+    "energyKWh": 1.2,
+    "energySource": "estimated"
+  },
+  {
+    "version": 1,
+    "source": "demo",
+    "pondId": "pond-01",
+    "deviceId": "sim-01",
+    "bootId": "case-4",
+    "seq": 1,
+    "measuredAt": "2026-12-15T04:30:00Z",
+    "doMgL": 5.2,
+    "doQuality": "valid",
+    "tempC": 27.4,
+    "forecast30MgL": null,
+    "modelId": null,
+    "primary": {
+      "request": false,
+      "feedback": "tripped"
+    },
+    "backup": {
+      "request": true,
+      "feedback": "unknown"
+    },
+    "currentA": 0,
+    "load": "critical",
+    "ph": {
+      "value": 7.4,
+      "measuredAt": "2026-12-15T03:00:00Z"
+    },
+    "tdsMgL": {
+      "value": 320,
+      "measuredAt": "2026-12-15T03:00:00Z"
+    },
+    "energyKWh": 1.2,
+    "energySource": "estimated"
+  },
+  {
+    "version": 1,
+    "source": "demo",
+    "pondId": "pond-01",
+    "deviceId": "sim-01",
+    "bootId": "case-5",
+    "seq": 1,
+    "measuredAt": "2026-12-15T04:30:00Z",
+    "doMgL": 5.4,
+    "doQuality": "valid",
+    "tempC": 27.4,
+    "forecast30MgL": 4.8,
+    "modelId": "demo-regression",
+    "primary": {
+      "request": true,
+      "feedback": "unknown"
+    },
+    "backup": {
+      "request": null,
+      "feedback": "absent"
+    },
+    "currentA": null,
+    "load": null,
+    "ph": {
+      "value": 7.4,
+      "measuredAt": "2026-12-15T03:00:00Z"
+    },
+    "tdsMgL": {
+      "value": 320,
+      "measuredAt": "2026-12-15T03:00:00Z"
+    },
+    "energyKWh": 1.2,
+    "energySource": "estimated"
+  }
+]

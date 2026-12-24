@@ -1,0 +1,22 @@
+{
+  "language": "hi-IN",
+  "nativeName": "हिन्दी",
+  "status": "manifest-ready-awaiting-native-recordings",
+  "fallback": "Web Speech API localService hi-IN",
+  "clips": {
+    "greeting": "hi-IN/greeting.ogg",
+    "source_demo": "hi-IN/source_demo.ogg",
+    "source_usb": "hi-IN/source_usb.ogg",
+    "status_ok": "hi-IN/status_ok.ogg",
+    "status_low_do": "hi-IN/status_low_do.ogg",
+    "status_probe_lost": "hi-IN/status_probe_lost.ogg",
+    "status_motor_trip": "hi-IN/status_motor_trip.ogg",
+    "status_predictive": "hi-IN/status_predictive.ogg",
+    "status_stale": "hi-IN/status_stale.ogg",
+    "decimal": "hi-IN/dashamlav.ogg",
+    "unit_mgL": "hi-IN/mg_per_litre.ogg",
+    "unit_degC": "hi-IN/deg_celsius.ogg",
+    "unit_amp": "hi-IN/amperes.ogg",
+    "unit_kWh": "hi-IN/kwh.ogg"
+  }
+}

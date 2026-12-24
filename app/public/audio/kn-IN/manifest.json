@@ -1,0 +1,22 @@
+{
+  "language": "kn-IN",
+  "nativeName": "ಕನ್ನಡ",
+  "status": "manifest-ready-awaiting-native-recordings",
+  "fallback": "Web Speech API localService kn-IN",
+  "clips": {
+    "greeting": "kn-IN/greeting.ogg",
+    "source_demo": "kn-IN/source_demo.ogg",
+    "source_usb": "kn-IN/source_usb.ogg",
+    "status_ok": "kn-IN/status_ok.ogg",
+    "status_low_do": "kn-IN/status_low_do.ogg",
+    "status_probe_lost": "kn-IN/status_probe_lost.ogg",
+    "status_motor_trip": "kn-IN/status_motor_trip.ogg",
+    "status_predictive": "kn-IN/status_predictive.ogg",
+    "status_stale": "kn-IN/status_stale.ogg",
+    "decimal": "kn-IN/dashamansha.ogg",
+    "unit_mgL": "kn-IN/mg_per_litre.ogg",
+    "unit_degC": "kn-IN/deg_celsius.ogg",
+    "unit_amp": "kn-IN/amperes.ogg",
+    "unit_kWh": "kn-IN/kwh.ogg"
+  }
+}
